@@ -50,7 +50,12 @@ mention of the 1/r Coulomb potential in a Hilbert space
 file. A constant and a potential are not a Coulomb systems
 theory. Its Gell-Mann hits are the generalized Gell-Mann
 matrices of the special unitary Lie algebra, namesakes,
-not the Gell-Mann and Brueckner electron gas work. Mathlib
+not the Gell-Mann and Brueckner electron gas work. The
+Araki-Lieb-Thirring trace inequality for Hermitian
+matrices sits in Physlib's ForMathlib file
+QuantumInfo/ForMathlib/HermitianMat/Rpow.lean; it is a
+matrix trace inequality, not the fermion kinetic bound,
+and it is not Coulomb systems coverage. Mathlib
 holds zero files on every audit term in this set. The
 audit is in the expansion run workspace, file
 evidence/audit-x3.txt.

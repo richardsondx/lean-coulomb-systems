@@ -25,7 +25,7 @@ This project is part of [Physics in Lean](https://github.com/richardsondx/physic
 
 Pilot done. Tier 1, 2 Dec 2026, independent checker verdict v01.
 
-Audit, 2 Dec 2026: jellium 0 files in Physlib, 0 in Mathlib. Electron gas 0 and 0. Lieb-Thirring 0 and 0. Lieb-Oxford 0 and 0. Coulomb 3 and 0. Gell-Mann 3 and 0. Uniform electron 0 and 0. The Coulomb hits in Physlib are the Coulomb constant in Electromagnetism/Basic.lean, the hydrogen Coulomb potential in QuantumMechanics/Hydrogen/Basic.lean, and one prose mention of the 1/r Coulomb potential in a Hilbert space file. A constant and a potential are not a Coulomb systems theory. The Gell-Mann hits are the generalized Gell-Mann matrices of the special unitary Lie algebra, namesakes, not the Gell-Mann and Brueckner electron gas work. No Physlib or Mathlib file holds a Lieb-Thirring inequality, a Lieb-Oxford bound, a jellium ground state, or an electron gas correlation energy.
+Audit, 2 Dec 2026: jellium 0 files in Physlib, 0 in Mathlib. Electron gas 0 and 0. Lieb-Thirring 0 and 0. Lieb-Oxford 0 and 0. Coulomb 3 and 0. Gell-Mann 3 and 0. Uniform electron 0 and 0. The Coulomb hits in Physlib are the Coulomb constant in Electromagnetism/Basic.lean, the hydrogen Coulomb potential in QuantumMechanics/Hydrogen/Basic.lean, and one prose mention of the 1/r Coulomb potential in a Hilbert space file. A constant and a potential are not a Coulomb systems theory. The Gell-Mann hits are the generalized Gell-Mann matrices of the special unitary Lie algebra, namesakes, not the Gell-Mann and Brueckner electron gas work. The Araki-Lieb-Thirring trace inequality for Hermitian matrices sits in Physlib's ForMathlib file QuantumInfo/ForMathlib/HermitianMat/Rpow.lean; it is a matrix trace inequality, not the fermion kinetic bound, and it is not Coulomb systems coverage. No Physlib or Mathlib file holds a Lieb-Thirring inequality, a Lieb-Oxford bound, a jellium ground state, or an electron gas correlation energy.
 
 ## What Lean has checked
 
@@ -85,7 +85,7 @@ Every file must pass with exit 0. Every file must have no sorry. Every file may 
 
 ## Prior work
 
-Physlib holds zero files on jellium, the electron gas, Lieb-Thirring, Lieb-Oxford, and the uniform electron gas. Mathlib holds zero files on every audit term in this set. The Physlib Coulomb hits are the Coulomb constant and the hydrogen potential, with one prose mention of the 1/r potential. The Physlib Gell-Mann hits are Lie algebra matrices, namesakes. This project builds the recorded pair class and proves its first theorems. The audit is in the expansion run workspace, file evidence/audit-x3.txt.
+Physlib holds zero files on jellium, the electron gas, Lieb-Thirring, Lieb-Oxford, and the uniform electron gas. Mathlib holds zero files on every audit term in this set. The Physlib Coulomb hits are the Coulomb constant and the hydrogen potential, with one prose mention of the 1/r potential. The Physlib Gell-Mann hits are Lie algebra matrices, namesakes. The Araki-Lieb-Thirring trace inequality for Hermitian matrices sits in Physlib's ForMathlib file QuantumInfo/ForMathlib/HermitianMat/Rpow.lean; it is a matrix trace inequality, not the fermion kinetic bound, and it is not Coulomb systems coverage. This project builds the recorded pair class and proves its first theorems. The audit is in the expansion run workspace, file evidence/audit-x3.txt.
 
 ## Citing the project
 
